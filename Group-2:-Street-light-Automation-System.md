@@ -4,13 +4,14 @@
 * Fatima Hassan
 * Menna Ghalwash - https://github.com/Menna235
 * Salma Aly
-* Akram Aziz - https://github.com/akramazizz
+**  Akram Aziz - https://github.com/akramazizz
 
 ## Motivation
 
 ## Solution
 
 ## Components
+** 
 
 ## Architecture
 
