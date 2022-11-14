@@ -2,7 +2,7 @@
 
 ## Authors:
 * Fatima Hassan
-* Menna Ghalwash https://github.com/Menna235
+* Menna Ghalwash - https://github.com/Menna235
 * Salma Aly
 * Akram Aziz
 
