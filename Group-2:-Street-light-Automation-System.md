@@ -11,7 +11,7 @@
 ## Solution
 
 ## Components
-### Hardware Components
+  ### Hardware Components
 
 ## Architecture
 
