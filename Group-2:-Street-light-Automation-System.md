@@ -18,8 +18,10 @@
 * Infrared Obstacle Detection Sensor: FC51
 ##### or
 * Passive Infrared (PIR) Motion Sensor: HC-SR501
+
    ### Software Components
-*
+* Keil uVision 5
+* STM32CubeMX
 
 ## Architecture
 
