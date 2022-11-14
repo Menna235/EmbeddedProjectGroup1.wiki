@@ -12,6 +12,6 @@
 
 ## Components
 
-## Block Diagrams
+## Architecture
 
 
