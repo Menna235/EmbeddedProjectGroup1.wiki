@@ -45,6 +45,4 @@ Traditional street lights consume large amounts of energy and require ongoing ma
 ## Architecture
 
 
-
-
 ![schematic](https://user-images.githubusercontent.com/64085224/201796614-2b2f0693-2be6-4449-be44-296598c3637e.png)
