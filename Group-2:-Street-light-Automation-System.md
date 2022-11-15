@@ -9,7 +9,7 @@
 ## Motivation
 Traditional street lights consume large amounts of energy and require ongoing maintenance. In addition to that, they do not offer any modifications in regards to the brightness of the light. That’s why we need a smart lighting system where the lights are turned on only when needed and adjusted according to the time of the day. 
 
-##Solution
+## Solution
 
 ## Components
   ### Hardware Components
