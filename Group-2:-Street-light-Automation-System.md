@@ -13,13 +13,31 @@
 ## Components
   ### Hardware Components
 * STM32 Nucleo-32: STM32L432KC
+
+![stm32l432](https://user-images.githubusercontent.com/64085224/201795799-b56c5de4-2f86-414d-91f0-b9eb324c88ba.png)
+
 * Light Dependent Resistor (LDR) Sensor
+
+
+![LDR-Resistor](https://user-images.githubusercontent.com/64085224/201795497-859e728b-f056-4102-80f1-7b9ae2fe8ae0.png)
+
+
 * LEDs
+
+![68747470733a2f2f352e696d696d672e636f6d2f64617461352f444e2f53452f4d592d333239393238392f356d6d2d6c65642d6c696768742d656d697474696e672d64696f64652d353030783530302e6a7067 ](https://user-images.githubusercontent.com/64085224/201795173-47646bdd-0995-4ba8-93cf-7180681ad7a8.png)
+
+
 * Infrared Obstacle Detection Sensor: FC51
+
+![ir](https://user-images.githubusercontent.com/64085224/201795929-3624a8ce-3aa4-47c9-8615-59259a99c40a.png)
+
 ##### or
 * Passive Infrared (PIR) Motion Sensor: HC-SR501
 
-   ### Software Components
+![Passive ](https://user-images.githubusercontent.com/64085224/201796103-ad59a94a-0387-4697-9464-c064ed69e2e5.png)
+
+
+### Software Components
 * Keil uVision 5
 * STM32CubeMX
 
