@@ -3,14 +3,18 @@
 ## Authors:
 * Fatima Hassan - https://github.com/fatimahassann 
 * Menna Ghalwash - https://github.com/Menna235
-* Salma Aly
+* Salma Aly- https://github.com/S-MAly
 * Akram Aziz - https://github.com/akramazizz
 
 ## Motivation
-Traditional street lights consume large amounts of energy and require ongoing maintenance. In addition to that, they do not offer any modifications in regards to the brightness of the light. That’s why we need a smart lighting system where the lights are turned on only when needed and adjusted according to the time of the day. 
+Traditional streetlights consume large amounts of energy and require ongoing maintenance. In addition, they do not offer any modifications regarding the brightness of the light. That’s why we need a smart lighting system where the lights are turned on only when needed and adjusted according to the time of the day. 
 
 ## Solution
-
+We aim to apply our knowledge from the Embedded Systems course in this project, which involves the following:
+* Using motion sensor to detect vehicle movement
+* Calculating the speed of the vehicle to light the lamp beforehand
+* Balancing the light brightness to consume the minimum needed energy
+ 
 ## Components
   ### Hardware Components
 * STM32 Nucleo-32: STM32L432KC
