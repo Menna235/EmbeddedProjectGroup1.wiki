@@ -1,14 +1,15 @@
 # Embedded Systems - Project1: Street light Automation System
 
 ## Authors:
-* Fatima Hassan
+* Fatima Hassan - https://github.com/fatimahassann 
 * Menna Ghalwash - https://github.com/Menna235
 * Salma Aly
 * Akram Aziz - https://github.com/akramazizz
 
 ## Motivation
+Traditional street lights consume large amounts of energy and require ongoing maintenance. In addition to that, they do not offer any modifications in regards to the brightness of the light. That’s why we need a smart lighting system where the lights are turned on only when needed and adjusted according to the time of the day. 
 
-## Solution
+##Solution
 
 ## Components
   ### Hardware Components
