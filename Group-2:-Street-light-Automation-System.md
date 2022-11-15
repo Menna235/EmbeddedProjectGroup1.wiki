@@ -13,7 +13,7 @@
 ## Components
   ### Hardware Components
 * STM32 Nucleo-32: STM32L432KC
-* Photoresistor module: 
+* Photoresistor
 * LEDs
 * Infrared Obstacle Detection Sensor: FC51
 ##### or
