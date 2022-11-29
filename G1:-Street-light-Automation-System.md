@@ -49,7 +49,8 @@ We aim to apply our knowledge from the Embedded Systems course in this project, 
 ## Architecture
 
 
-![schematic](https://user-images.githubusercontent.com/64085224/201796614-2b2f0693-2be6-4449-be44-296598c3637e.png)
+![Arch](https://user-images.githubusercontent.com/64085224/204672478-341c100a-bccb-4ba4-b3eb-1d6184647f87.png)
+
 
 ## Demo 1
 In this stage, we were able to build the system that simulates the traffic lights system, it includes: 
