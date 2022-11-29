@@ -32,9 +32,10 @@ We aim to apply our knowledge from the Embedded Systems course in this project, 
 ![68747470733a2f2f352e696d696d672e636f6d2f64617461352f444e2f53452f4d592d333239393238392f356d6d2d6c65642d6c696768742d656d697474696e672d64696f64652d353030783530302e6a7067 ](https://user-images.githubusercontent.com/64085224/201795173-47646bdd-0995-4ba8-93cf-7180681ad7a8.png)
 
 
-* Infrared Obstacle Detection Sensor: FC51
+* IR Obstacle Avoidance Sensor 
 
-![ir](https://user-images.githubusercontent.com/64085224/201795929-3624a8ce-3aa4-47c9-8615-59259a99c40a.png)
+![IR png](https://user-images.githubusercontent.com/64085224/204638106-9c1b9425-fe29-4428-ab24-4bef672cc762.png)
+
 
 ##### or
 * Passive Infrared (PIR) Motion Sensor: HC-SR501
