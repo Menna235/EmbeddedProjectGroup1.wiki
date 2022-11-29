@@ -58,8 +58,8 @@ In this stage, we were able to build the system that simulates the traffic light
 - 1 LDR
 
 Circuit: 
+![circuit](https://user-images.githubusercontent.com/67049313/204613777-dec4d008-da13-48ac-88f7-146b22559b23.png)
 
-![IMG_1472](https://user-images.githubusercontent.com/67049313/204613613-00fc6aae-382a-4225-a185-17aeb966e21c.png)
 
 
 Link to demo: 
