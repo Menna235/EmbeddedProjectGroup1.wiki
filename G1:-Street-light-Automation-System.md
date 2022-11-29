@@ -50,3 +50,14 @@ We aim to apply our knowledge from the Embedded Systems course in this project, 
 
 
 ![schematic](https://user-images.githubusercontent.com/64085224/201796614-2b2f0693-2be6-4449-be44-296598c3637e.png)
+
+##Demo 1
+In this stage, we were able to build the system that simulates the traffic lights system, it includes: 
+- 4 motion sensors
+- 4 LEDs
+- 1 LDR
+
+Circuit: 
+![IMG_1471](https://user-images.githubusercontent.com/67049313/204612294-c49748c2-bf21-408e-a750-14428409193a.jpg)
+
+Link to demo: 
