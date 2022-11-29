@@ -36,11 +36,10 @@ We aim to apply our knowledge from the Embedded Systems course in this project, 
 
 ![IR png](https://user-images.githubusercontent.com/64085224/204638106-9c1b9425-fe29-4428-ab24-4bef672cc762.png)
 
+* 15K ohms Resistor
 
-##### or
-* Passive Infrared (PIR) Motion Sensor: HC-SR501
 
-![Passive ](https://user-images.githubusercontent.com/64085224/201796103-ad59a94a-0387-4697-9464-c064ed69e2e5.png)
+![Screenshot 2022-11-29 221501](https://user-images.githubusercontent.com/64085224/204638581-dda1c9d9-3a2f-4a7f-918c-12f3851e1e7d.png)
 
 
 ### Software Components
@@ -59,7 +58,9 @@ In this stage, we were able to build the system that simulates the traffic light
 - 1 LDR
 
 Circuit: 
-![circuit](https://user-images.githubusercontent.com/67049313/204613777-dec4d008-da13-48ac-88f7-146b22559b23.png)
+
+
+![IMG_5283](https://user-images.githubusercontent.com/64085224/204639024-18f7cc54-544a-44ee-8f9a-4dd61c25d466.jpg)
 
 
 
