@@ -12,7 +12,7 @@ Traditional streetlights consume large amounts of energy and require ongoing mai
 ## Solution
 We aim to apply our knowledge from the Embedded Systems course in this project, which involves the following:
 * Using motion sensor to detect vehicle movement
-* Calculating the speed of the vehicle to light the lamp beforehand
+* Using a sensor to detect day light presence
 * Balancing the light brightness to consume the minimum needed energy
  
 ## Components
