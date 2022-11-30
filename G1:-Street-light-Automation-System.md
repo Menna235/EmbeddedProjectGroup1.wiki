@@ -14,6 +14,21 @@ We aim to apply our knowledge from the Embedded Systems course in this project, 
 * Using motion sensor to detect vehicle movement
 * Using a sensor to detect day light presence
 * Balancing the light brightness to consume the minimum needed energy
+
+## Features
+We aim to provide a smart street light system for highways. 
+The system functioning objective is as following :  
+
+* Detects motion of vehicle 
+* If daylight is not detected street light is lit  
+* If all sensors are detecting motion and no daylight , the system decreases the average light intensity of street lights
+
+
+## Scope
+This will be implemented on: 
+* Long highways with specific speed limit
+* Intercity roads, which usually not busy.
+
  
 ## Components
   ### Hardware Components
