@@ -7,7 +7,7 @@
 * Akram Aziz - https://github.com/akramazizz
 
 ## Motivation
-Traditional streetlights consume large amounts of energy and require ongoing maintenance. In addition, they do not offer any modifications regarding the brightness of the light. That’s why we need a smart lighting system where the lights are turned on only when needed and adjusted according to the time of the day. 
+Traditional streetlights consume large amounts of energy and require ongoing maintenance. In addition, they do not offer any modifications regarding the brightness of the light. That’s why we need a smart lighting system where the lights are turned on only when needed and adjusted according to the time of the day and according to traffic. 
 
 ## Solution
 We aim to apply our knowledge from the Embedded Systems course in this project, which involves the following:
@@ -74,10 +74,10 @@ In this stage, we were able to build the system that simulates the traffic light
 - 1 LDR
 
 Circuit: 
-
+This circuit represents four streetlights and each light is turned on when the sensor beforehand detects a car. Here's a photo of the circuit before implementing the 3D model:
 
 ![IMG_5283](https://user-images.githubusercontent.com/64085224/204639024-18f7cc54-544a-44ee-8f9a-4dd61c25d466.jpg)
 
 
 
-Link to demo: 
+Link to first demo: 
