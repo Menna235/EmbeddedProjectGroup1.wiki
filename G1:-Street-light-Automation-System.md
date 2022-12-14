@@ -66,6 +66,8 @@ This will be implemented on:
 
 ![Arch](https://user-images.githubusercontent.com/64085224/204672478-341c100a-bccb-4ba4-b3eb-1d6184647f87.png)
 
+![file:///Users/mennaghalwash/Desktop/Draft%201.png](file:///Users/mennaghalwash/Desktop/Draft%201.png)
+
 
 ## Demo 1
 In this stage, we were able to build the system that simulates the traffic lights system, it includes: 
