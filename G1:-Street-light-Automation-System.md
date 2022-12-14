@@ -85,6 +85,15 @@ https://drive.google.com/drive/folders/1Ns9d52jxVbqeJSwAlhIhqGWH6Cog8akU?usp=sha
 
 ## Final Demo 
 
+## 3D model
+- We created a 3D model by printing components 
+
+![WhatsApp Image 2022-12-14 at 1 56 04 PM](https://user-images.githubusercontent.com/63955745/207661616-a3f4d9a1-1c9e-44da-8ebe-e721031111d8.jpeg)
+
+## PWM
+- Added Pulse-width modulation in order to account for when there is traffic, intensity of light decreases. 
+
+
 ## Future Work
 - Connecting the street lights to a system where it can send if the lamp is non functional.
 - Having a GPS module in the street light to indicate the location of the led which is nonfunctional.
