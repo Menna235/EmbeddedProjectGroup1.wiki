@@ -64,8 +64,7 @@ This will be implemented on:
 ## Architecture
 
 
-![Arch](https://user-images.githubusercontent.com/64085224/204672478-341c100a-bccb-4ba4-b3eb-1d6184647f87.png)
-
+![Draft 1](https://user-images.githubusercontent.com/63955745/207660532-597328c0-d8b3-4280-ae33-cf4e49d51589.png)
 
 
 ## Demo 1
