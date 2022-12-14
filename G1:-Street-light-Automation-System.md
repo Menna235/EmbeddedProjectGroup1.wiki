@@ -90,3 +90,6 @@ https://drive.google.com/drive/folders/1Ns9d52jxVbqeJSwAlhIhqGWH6Cog8akU?usp=sha
 - Having a GPS module in the street light to indicate the location of the led which is nonfunctional.
 - Create a real-time dashboard to monitor the power consumption. 
 
+Link to final demo: 
+https://drive.google.com/drive/folders/1Wbmjvp6gZyYPXSM3AmdcUler0MQhyzEb?usp=share_link
+
