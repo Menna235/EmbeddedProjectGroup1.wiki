@@ -94,12 +94,12 @@ https://drive.google.com/drive/folders/1Ns9d52jxVbqeJSwAlhIhqGWH6Cog8akU?usp=sha
 Link to final demo: 
 https://drive.google.com/drive/folders/1Wbmjvp6gZyYPXSM3AmdcUler0MQhyzEb?usp=share_link
 
-* 3D model
+### 3D model
 - We created a 3D model by printing components 
 
 ![WhatsApp Image 2022-12-14 at 1 56 04 PM](https://user-images.githubusercontent.com/63955745/207661616-a3f4d9a1-1c9e-44da-8ebe-e721031111d8.jpeg)
 
-* PWM
+### PWM
 - Added Pulse-width modulation in order to account for when there is traffic, intensity of light decreases. 
 
 
