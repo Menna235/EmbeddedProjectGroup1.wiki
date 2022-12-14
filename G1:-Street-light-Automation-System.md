@@ -82,3 +82,11 @@ This circuit represents four streetlights and each light is turned on when the s
 
 Link to first demo: 
 https://drive.google.com/drive/folders/1Ns9d52jxVbqeJSwAlhIhqGWH6Cog8akU?usp=share_link
+
+## Final Demo 
+
+## Future Work
+- Connecting the street lights to a system where it can send if the lamp is non functional.
+- Having a GPS module in the street light to indicate the location of the led which is nonfunctional.
+- Create a real-time dashboard to monitor the power consumption. 
+
