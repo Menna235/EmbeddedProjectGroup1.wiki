@@ -91,13 +91,15 @@ Link to first demo:
 https://drive.google.com/drive/folders/1Ns9d52jxVbqeJSwAlhIhqGWH6Cog8akU?usp=share_link
 
 ## Final Demo 
+Link to final demo: 
+https://drive.google.com/drive/folders/1Wbmjvp6gZyYPXSM3AmdcUler0MQhyzEb?usp=share_link
 
-## 3D model
+* 3D model
 - We created a 3D model by printing components 
 
 ![WhatsApp Image 2022-12-14 at 1 56 04 PM](https://user-images.githubusercontent.com/63955745/207661616-a3f4d9a1-1c9e-44da-8ebe-e721031111d8.jpeg)
 
-## PWM
+* PWM
 - Added Pulse-width modulation in order to account for when there is traffic, intensity of light decreases. 
 
 
@@ -110,8 +112,6 @@ https://drive.google.com/drive/folders/1Ns9d52jxVbqeJSwAlhIhqGWH6Cog8akU?usp=sha
 - Time Constraints
 - 3D printing
 
-Link to final demo: 
-https://drive.google.com/drive/folders/1Wbmjvp6gZyYPXSM3AmdcUler0MQhyzEb?usp=share_link
 
 ## Slides
 https://docs.google.com/presentation/d/1l5NdP5DFU06x7QDu1hoCeR2B9wgZJhgyV4Wb0zbL5t4/edit?usp=sharing
