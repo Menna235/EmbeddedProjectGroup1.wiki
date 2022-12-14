@@ -118,4 +118,6 @@ https://docs.google.com/presentation/d/1l5NdP5DFU06x7QDu1hoCeR2B9wgZJhgyV4Wb0zbL
 
 ## References 
 https://physics.stackexchange.com/questions/406350/what-is-the-formula-for-the-intensity-of-light-and-how-are-amplitude-frequency
+https://docs.sunfounder.com/projects/sensorkit-v2-arduino/en/latest/lesson_31.html
+
 
